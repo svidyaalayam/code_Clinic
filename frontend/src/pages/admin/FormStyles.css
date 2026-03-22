@@ -1,0 +1,102 @@
+/* Overlay for form modals */
+.form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form container */
+.form-container {
+  background: white;
+  padding: 25px;
+  width: 700px;
+  border-radius: 10px;
+}
+
+/* Grid layout for inputs and selects */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Section label */
+.section-label {
+  margin-top: 20px;
+  display: block;
+  font-weight: 600;
+}
+
+/* Chips (for doctor specializations or tags if needed) */
+.chips-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 15px 0;
+}
+
+.chip {
+  padding: 6px 12px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.chip.selected {
+  background: #4f46e5;
+  color: white;
+}
+
+/* Textarea styling */
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+/* Form actions (buttons at bottom) */
+.form-actions {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.save-btn {
+  background: #16a34a;
+  color: white;
+  padding: 8px 16px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background: #15803d;
+}
+
+.cancel-btn {
+  background: #dc2626;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #b91c1c;
+}
